@@ -20,4 +20,11 @@ By the way here is an example to run this:
 node mitm/index.js HACS202_B 10000 172.20.0.123 101 true scramble_all.js
 ```
 
+Random:
+
+```bash
+iptables -A INPUT -s [attacker IP] -p tcp -d 172.20.0.1 --dport [MITM port] -j DROP
+pct restore 109 /var/lib/vz/dump/vzdump-lxc-109-2020_04_17-11_01_00.tar --storage local-lvm
+```
+
 I think Derek is very awesome.
